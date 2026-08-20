@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\interfaces\\ibalancecalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\interfaces\\ibalancecalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\controllers\\sharedexpensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\controllers\\sharedexpensescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\services\\balancecalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\services\\balancecalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\repositories\\sharedexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\repositories\\sharedexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\sharedexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\sharedexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\expenseparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\expenseparticipant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\enums\\splittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\enums\\splittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\dtos\\userbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\dtos\\userbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\dtos\\createsharedexpenseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\dtos\\createsharedexpenseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\models\\dtos\\balancesummaryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\models\\dtos\\balancesummaryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\interfaces\\isharedexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\interfaces\\isharedexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|c:\\users\\iteem\\desktop\\fintrack-api\\fintrack-api\\fintrack-api\\fintrack-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5AA958A2-06CC-4D61-AC98-DF66B53ECD50}|FinTrack-API\\FinTrack-API.csproj|solutionrelative:fintrack-api\\fintrack-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BalanceCalculationService.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Services\\BalanceCalculationService.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Services\\BalanceCalculationService.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Services\\BalanceCalculationService.cs",
+              "RelativeToolTip": "FinTrack-API\\Services\\BalanceCalculationService.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAiwJQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:30:20.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Services\\TransactionService.cs",
+              "RelativeToolTip": "FinTrack-API\\Services\\TransactionService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:30:33.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Program.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Program.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Program.cs",
+              "RelativeToolTip": "FinTrack-API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:05:06.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SharedExpensesController.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Controllers\\SharedExpensesController.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Controllers\\SharedExpensesController.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Controllers\\SharedExpensesController.cs",
+              "RelativeToolTip": "FinTrack-API\\Controllers\\SharedExpensesController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:26:01.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBalanceCalculationService.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\IBalanceCalculationService.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Interfaces\\IBalanceCalculationService.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\IBalanceCalculationService.cs",
+              "RelativeToolTip": "FinTrack-API\\Interfaces\\IBalanceCalculationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:27:16.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "FinTrack-API\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:29:53.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SharedExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Repositories\\SharedExpenseRepository.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Repositories\\SharedExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Repositories\\SharedExpenseRepository.cs",
+              "RelativeToolTip": "FinTrack-API\\Repositories\\SharedExpenseRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwDcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:29:40.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\Transaction.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\Transaction.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:29:19.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SharedExpense.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\SharedExpense.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\SharedExpense.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\SharedExpense.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\SharedExpense.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:29:03.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpenseParticipant.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\ExpenseParticipant.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\ExpenseParticipant.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\ExpenseParticipant.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\ExpenseParticipant.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:28:45.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SplitType.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\Enums\\SplitType.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\Enums\\SplitType.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\Enums\\SplitType.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\Enums\\SplitType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:17:56.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserBalance.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\UserBalance.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\DTOs\\UserBalance.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\UserBalance.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\DTOs\\UserBalance.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:20:50.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateSharedExpenseResponse.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\CreateSharedExpenseResponse.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\DTOs\\CreateSharedExpenseResponse.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\CreateSharedExpenseResponse.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\DTOs\\CreateSharedExpenseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:20:35.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BalanceSummaryResponse.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\BalanceSummaryResponse.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Models\\DTOs\\BalanceSummaryResponse.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Models\\DTOs\\BalanceSummaryResponse.cs",
+              "RelativeToolTip": "FinTrack-API\\Models\\DTOs\\BalanceSummaryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:20:13.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Interfaces\\ITransactionService.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ITransactionService.cs",
+              "RelativeToolTip": "FinTrack-API\\Interfaces\\ITransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:28:05.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Interfaces\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ITransactionRepository.cs",
+              "RelativeToolTip": "FinTrack-API\\Interfaces\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:27:50.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISharedExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ISharedExpenseRepository.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Interfaces\\ISharedExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Interfaces\\ISharedExpenseRepository.cs",
+              "RelativeToolTip": "FinTrack-API\\Interfaces\\ISharedExpenseRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:27:35.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "FinTrack-API\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:26:46.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FinTrack-API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FinTrack-API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:26:26.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FinTrack-API",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\FinTrack-API.csproj",
+              "RelativeDocumentMoniker": "FinTrack-API\\FinTrack-API.csproj",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\FinTrack-API.csproj",
+              "RelativeToolTip": "FinTrack-API\\FinTrack-API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-20T07:05:47.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\appsettings.json",
+              "RelativeDocumentMoniker": "FinTrack-API\\appsettings.json",
+              "ToolTip": "C:\\Users\\iteem\\Desktop\\fintrack-api\\FinTrack-API\\FinTrack-API\\appsettings.json",
+              "RelativeToolTip": "FinTrack-API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T07:05:20.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
